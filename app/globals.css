@@ -1,0 +1,24 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Temporary display font fallback (Motter Corpus to be connected via Adobe Fonts) */
+:root {
+  --font-display: "ITC Motter Corpus", Alata, system-ui, sans-serif;
+}
+
+/* Micro-pattern using 'cm' vibe (very subtle) */
+.cm-pattern {
+  background-image: radial-gradient(currentColor 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: #e5e7eb; /* light gray dot */
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 3px solid #568495;
+  outline-offset: 2px;
+}
+
+@import "../styles/components.css";

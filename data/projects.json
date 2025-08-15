@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Teamtrack App",
+    "tools": "React, Vite, Tailwind, Pagination",
+    "description": "A detailed app built with React + Vite + Tailwind, implementing pagination and optimized state updates. Includes features for team collaboration and task tracking. Optimized performance with lazy loading and memoization for seamless navigation.Persistent data with local storage, so tasks and project info remain available even after refreshing.Pagination for clean, manageable task lists.Intuitive UI styled with Tailwind CSS, focusing on clarity and usability.Scalable design to easily add features like user authentication, team collaboration, or analytics.",
+    "github": "https://github.com/Carlaalexa12/Team",
+    "cover": "/teamtrack.jpg"
+  },
+  {
+    "title": "Icecream Store Website",
+    "tools": "HTML, CSS, Vanilla JS",
+    "description": "My very first web project — a fully responsive ice cream store website built with pure HTML, CSS, and JavaScript.",
+    "github": "https://carlaalexa12.github.io/Project-3.1/",
+    "cover": "/icecream.jpg",
+    "images": [
+      "/icecream-1.jpg",
+      "/icecream-2.jpg"
+    ]
+  },
+  {
+    "title": "App Wireframe (Low & High Fidelity)",
+    "tools": "Adobe Illustrator",
+    "description": "Wireframes designed in Illustrator showing both low fidelity and high fidelity versions. These long vertical images allow the viewer to scroll through the full app layout.",
+    "cover": "/wireframe.jpg",
+    "images": [
+      "/wireframe-low.jpg",
+      "/wireframe-high.jpg"
+    ]
+  },
+  {
+    "title": "Studyflow",
+    "tools": "React, LocalStorage",
+    "description": "A productivity tool using React functionalities and LocalStorage for saving user progress between sessions.",
+    "github": "https://github.com/Carlaalexa12/Studyflow",
+    "cover": "/studyflow.jpg"
+  },
+  {
+    "title": "Donut Store High Fidelity Wireframe",
+    "tools": "Adobe XD",
+    "description": "High fidelity wireframes for a donut store app, including 3 screens with 4 pages each. Long images to showcase all details.",
+    "cover": "/donut.jpg",
+    "images": [
+      "donut-screen1.jpg",
+      "donut-screen2.jpg",
+      "donut-screen3.jpg"
+    ]
+  },
+  {
+    "title": "UI Kit",
+    "tools": "Adobe Illustrator",
+    "description": "A full UI Kit including the sketch version, grayscale version, and color version, designed for a modern app interface.",
+    "cover": "/uikit.jpg",
+    "images": [
+      "/sketch.png",
+      "/grayscale.png",
+      "/color2.png"
+    ]
+  }
+]
